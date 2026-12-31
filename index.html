@@ -164,16 +164,13 @@
     <!-- 2. HERO / HEADER WITH CHERRY BLOSSOMS -->
     <!-- ===================================== -->
     <header class="relative pt-2 pb-8 px-6 text-center overflow-hidden">
-      <!-- Delicate Cherry Blossom Branch SVG Garland -->
       <div class="w-full -mx-2 -mt-2 mb-3 pointer-events-none select-none">
         <svg viewBox="0 0 440 120" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
-          <!-- Main dark branch -->
           <path d="M-10,18 Q105,62 220,30 T450,24" fill="none" stroke="#5A332A" stroke-width="4.5" stroke-linecap="round"/>
           <path d="M70,40 Q110,75 155,70" fill="none" stroke="#5A332A" stroke-width="2.5" stroke-linecap="round"/>
           <path d="M275,28 Q325,70 365,62" fill="none" stroke="#5A332A" stroke-width="2.5" stroke-linecap="round"/>
           <path d="M180,38 Q210,78 245,82" fill="none" stroke="#5A332A" stroke-width="2" stroke-linecap="round"/>
 
-          <!-- Small green leaves -->
           <g fill="#7FA06D" opacity="0.9">
             <ellipse cx="45" cy="40" rx="14" ry="6" transform="rotate(-35 45 40)"/>
             <ellipse cx="132" cy="36" rx="12" ry="5" transform="rotate(28 132 36)"/>
@@ -184,7 +181,6 @@
             <ellipse cx="350" cy="60" rx="10" ry="4.5" transform="rotate(-20 350 60)"/>
           </g>
 
-          <!-- Cherry Berries -->
           <g>
             <circle cx="95" cy="68" r="6" fill="#C92A4C"/>
             <circle cx="93" cy="66" r="1.8" fill="#FFB3C1"/>
@@ -197,7 +193,6 @@
             <circle cx="408" cy="54" r="5" fill="#C92A4C"/>
           </g>
 
-          <!-- Reusable Blossom Petal Flower Group -->
           <defs>
             <g id="blossom">
               <circle cx="0" cy="-10" r="8" fill="#FFE0E9"/>
@@ -247,7 +242,6 @@
           <span class="text-base drop-shadow">❤️</span>
         </div>
 
-        <!-- 6-Card Grid (2 rows x 3 cols) -->
         <div class="grid grid-cols-3 gap-2.5 sm:gap-3 mb-5">
           <div class="bg-wine/75 border border-roseaccent/20 rounded-2xl py-3.5 px-1.5">
             <div id="cntYears" class="font-serif text-3xl font-bold text-roseaccent">0</div>
@@ -275,7 +269,6 @@
           </div>
         </div>
 
-        <!-- Two Pill Badges -->
         <div class="flex flex-col items-center gap-2.5">
           <div class="inline-flex items-center gap-2 bg-wine-border/70 border border-roseaccent/25 rounded-full px-4 py-1.5 text-xs text-offwhite">
             <span>📅</span>
@@ -298,14 +291,10 @@
         <span class="text-base">❤️</span>
       </div>
 
-      <!-- Carousel Container -->
       <div class="relative overflow-hidden rounded-3xl border border-roseaccent/25 bg-wine-light shadow-xl">
-        <div id="photoTrack" class="flex transition-transform duration-500 ease-out">
-          <!-- Slides injected by JS -->
-        </div>
+        <div id="photoTrack" class="flex transition-transform duration-500 ease-out"></div>
       </div>
 
-      <!-- Carousel Navigation -->
       <div class="flex items-center justify-center gap-6 mt-5">
         <button
           id="prevPhotoBtn"
@@ -332,7 +321,6 @@
         </button>
       </div>
 
-      <!-- Add / Replace Photos Action -->
       <div class="mt-4">
         <label
           for="photoUploadInput"
@@ -399,7 +387,6 @@
         <span class="text-base">❤️</span>
       </div>
 
-      <!-- Lined Notebook Paper Card -->
       <article class="lined-paper rounded-2xl px-6 py-7 text-left text-[#2D1A1E] border border-[#E5D5C5]">
         <h3 class="font-cursive text-[32px] font-bold text-[#9B2C52] leading-tight mb-4">
           Mi amorcito
@@ -426,9 +413,7 @@
         <span class="text-base">❤️</span>
       </div>
 
-      <!-- Ornate Gold Frame + Wheel -->
       <div class="relative w-[310px] h-[310px] mx-auto flex items-center justify-center">
-        <!-- Outer Gold Ornamental SVG Frame -->
         <svg viewBox="0 0 340 340" class="absolute inset-0 w-full h-full pointer-events-none z-20 drop-shadow-2xl">
           <defs>
             <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -438,12 +423,10 @@
               <stop offset="100%" stop-color="#AA7C11"/>
             </linearGradient>
           </defs>
-          <!-- Outer ornate ring -->
           <circle cx="170" cy="170" r="146" fill="none" stroke="url(#goldGrad)" stroke-width="11"/>
           <circle cx="170" cy="170" r="139" fill="none" stroke="#8B6508" stroke-width="1.5"/>
           <circle cx="170" cy="170" r="153" fill="none" stroke="#FFF0B3" stroke-width="1.2" opacity="0.8"/>
 
-          <!-- Decorative pearl dots around the gold frame -->
           <g fill="#FFF0B3" opacity="0.9">
             <circle cx="170" cy="24" r="3.2"/>
             <circle cx="215" cy="31" r="3.2"/>
@@ -462,13 +445,11 @@
             <circle cx="125" cy="31" r="3.2"/>
           </g>
 
-          <!-- Top golden arrow pointer -->
           <g transform="translate(170, 22)">
             <path d="M0,38 L-10,12 L-3,14 L-3,-8 L3,-8 L3,14 L10,12 Z" fill="url(#goldGrad)" stroke="#704E06" stroke-width="1.2"/>
             <circle cx="0" cy="8" r="3.5" fill="#D92B4B"/>
           </g>
 
-          <!-- Bottom rose cluster accent -->
           <g transform="translate(170, 310)">
             <ellipse cx="-38" cy="2" rx="18" ry="8" fill="#8AA670" transform="rotate(-20 -38 2)"/>
             <ellipse cx="38" cy="2" rx="18" ry="8" fill="#8AA670" transform="rotate(20 38 2)"/>
@@ -485,10 +466,8 @@
           </g>
         </svg>
 
-        <!-- Spinning Canvas Wheel -->
         <canvas id="wheelCanvas" width="270" height="270" class="rounded-full shadow-inner z-10"></canvas>
 
-        <!-- Center Red Wax Seal Heart -->
         <div class="absolute z-30 w-14 h-14 rounded-full bg-gradient-to-br from-[#C81E3A] via-[#9E142C] to-[#6E0D1D] border-2 border-[#E04F67]/60 shadow-[0_6px_16px_rgba(0,0,0,0.5)] flex items-center justify-center pointer-events-none">
           <svg class="w-7 h-7 text-[#FF99AC] drop-shadow" fill="currentColor" viewBox="0 0 24 24">
             <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
@@ -518,7 +497,6 @@
         <span class="text-base">❤️</span>
       </div>
 
-      <!-- Track Card -->
       <div class="inner-card rounded-2xl p-3.5 text-left">
         <div class="flex items-center gap-3.5">
           <div class="w-12 h-12 shrink-0 rounded-xl bg-offwhite text-wine font-serif font-bold text-lg flex items-center justify-center shadow">
@@ -541,7 +519,6 @@
           </button>
         </div>
 
-        <!-- Embedded YouTube Video Container -->
         <div id="youtubeContainer" class="hidden mt-4 rounded-xl overflow-hidden border border-roseaccent/25 aspect-video bg-black">
           <iframe
             id="youtubeIframe"
@@ -611,7 +588,6 @@
           Ver nuestra puntuación
         </button>
 
-        <!-- Result Box -->
         <div id="scoreResult" class="hidden mt-5 pt-4 border-t border-roseaccent/20 animate-pop-in">
           <div id="scorePercent" class="font-serif text-4xl font-bold text-roseaccent">100%</div>
           <p id="scoreMessage" class="text-sm text-offwhite mt-1.5">
@@ -637,9 +613,7 @@
     </footer>
   </main>
 
-  <!-- ===================================== -->
-  <!-- MODAL: PRIZE WHEEL RESULT             -->
-  <!-- ===================================== -->
+  <!-- MODAL: PRIZE WHEEL RESULT -->
   <div id="wheelModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-wine-light border border-roseaccent/40 rounded-3xl max-w-xs w-full p-6 text-center shadow-2xl animate-pop-in">
       <div class="text-4xl mb-2">🎁</div>
@@ -655,9 +629,7 @@
     </div>
   </div>
 
-  <!-- ===================================== -->
-  <!-- MODAL: CUSTOMIZE YOUTUBE SONG         -->
-  <!-- ===================================== -->
+  <!-- MODAL: CUSTOMIZE YOUTUBE SONG -->
   <div id="songModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-wine-light border border-roseaccent/40 rounded-3xl max-w-sm w-full p-6 shadow-2xl animate-pop-in">
       <h3 class="font-serif text-xl font-bold text-offwhite mb-1">Cambiar canción</h3>
@@ -692,9 +664,7 @@
     </div>
   </div>
 
-  <!-- ===================================== -->
-  <!-- MODAL: PHOTO LIGHTBOX (CLICK TO ZOOM) -->
-  <!-- ===================================== -->
+  <!-- MODAL: PHOTO LIGHTBOX -->
   <div
     id="photoLightboxModal"
     class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex flex-col items-center justify-center p-3 sm:p-6"
@@ -702,7 +672,6 @@
     aria-modal="true"
     aria-label="Vista ampliada de la foto"
   >
-    <!-- Top Bar: Counter & Close Button -->
     <div class="w-full max-w-4xl flex items-center justify-between mb-3 px-1">
       <span id="lightboxCounter" class="text-xs sm:text-sm font-medium text-rosemuted tracking-widest bg-wine-light/80 border border-roseaccent/30 px-3 py-1 rounded-full">
         1 / 5
@@ -716,7 +685,6 @@
       </button>
     </div>
 
-    <!-- Image Stage with Prev/Next Arrows -->
     <div id="lightboxStage" class="relative w-full max-w-4xl flex-1 flex items-center justify-center min-h-0 animate-pop-in">
       <button
         id="lightboxPrevBtn"
@@ -735,7 +703,6 @@
         class="max-w-full max-h-[75vh] w-auto h-auto object-contain rounded-2xl border border-roseaccent/25 shadow-2xl hidden"
       />
 
-      <!-- Fallback inside Lightbox when local file isn't found -->
       <div
         id="lightboxFallback"
         class="hidden w-full max-w-md aspect-[4/3] rounded-2xl border border-roseaccent/30 flex flex-col items-center justify-center p-6 text-center shadow-2xl"
@@ -757,7 +724,6 @@
       </button>
     </div>
 
-    <!-- Bottom Caption -->
     <div class="w-full max-w-2xl text-center mt-4 px-2">
       <p id="lightboxCaption" class="font-serif text-lg sm:text-xl text-offwhite font-semibold"></p>
       <p id="lightboxSub" class="text-xs sm:text-sm text-rosemuted mt-0.5"></p>
@@ -824,7 +790,6 @@
         img.alt = item.caption || 'Foto de pareja';
         img.className = 'w-full h-full object-cover absolute inset-0 z-10 transition-transform duration-500 group-hover:scale-105';
 
-        // Styled fallback card shown if the local image file isn't found in the preview environment
         const fallback = document.createElement('div');
         fallback.className = 'hidden px-6 text-center select-none z-0';
         fallback.innerHTML = `
@@ -841,7 +806,6 @@
           fallback.classList.remove('hidden');
         };
 
-        // Subtle zoom hint icon in top-right corner
         const zoomHint = document.createElement('div');
         zoomHint.className = 'absolute top-3 right-3 z-20 w-8 h-8 rounded-full bg-black/50 backdrop-blur-sm border border-white/25 text-offwhite flex items-center justify-center opacity-85 group-hover:opacity-100 group-hover:scale-110 transition pointer-events-none';
         zoomHint.innerHTML = `
@@ -857,7 +821,6 @@
           <p class="text-[11px] text-rosemuted">${item.sub || ''}</p>
         `;
 
-        // Open lightbox on click/tap
         slide.addEventListener('click', () => {
           openLightbox(index);
         });
@@ -880,7 +843,6 @@
       document.getElementById('photoCounter').textContent = `${currentSlide + 1} / ${galleryPhotos.length}`;
     }
 
-    // Lightbox modal state & handlers
     const lightboxModal = document.getElementById('photoLightboxModal');
     const lightboxImg = document.getElementById('lightboxImg');
     const lightboxFallback = document.getElementById('lightboxFallback');
@@ -895,7 +857,6 @@
       lightboxCaption.textContent = item.caption || '';
       lightboxSub.textContent = item.sub || '';
 
-      // Reset pop-in animation cleanly
       lightboxStage.classList.remove('animate-pop-in');
       void lightboxStage.offsetWidth;
       lightboxStage.classList.add('animate-pop-in');
@@ -945,14 +906,12 @@
       updateLightboxContent();
     });
 
-    // Close when clicking the dark backdrop
     lightboxModal.addEventListener('click', (e) => {
       if (e.target === lightboxModal || e.target === lightboxStage) {
         closeLightbox();
       }
     });
 
-    // Keyboard navigation (Escape, ArrowLeft, ArrowRight)
     document.addEventListener('keydown', (e) => {
       if (lightboxModal.classList.contains('hidden')) return;
       if (e.key === 'Escape') {
@@ -978,7 +937,6 @@
       updateGalleryPosition();
     });
 
-    // Swipe support on gallery
     let touchStartX = 0;
     const trackEl = document.getElementById('photoTrack');
     trackEl.addEventListener('touchstart', (e) => {
@@ -996,7 +954,6 @@
       }
     }, { passive: true });
 
-    // Upload up to 5 photos from device
     document.getElementById('photoUploadInput').addEventListener('change', (e) => {
       const files = Array.from(e.target.files).slice(0, 5);
       if (!files.length) return;
@@ -1147,7 +1104,6 @@
       document.getElementById('songModal').classList.add('hidden');
     });
 
-    // Smooth scroll from floating "Editar" button to gallery
     document.getElementById('openCustomizeBtn').addEventListener('click', () => {
       document.getElementById('gallerySection').scrollIntoView({ behavior: 'smooth' });
     });
@@ -1179,6 +1135,81 @@
       document.getElementById('scoreResult').classList.remove('hidden');
       spawnHearts();
     });
+
+    // =====================================================
+    // 6. LIVE RELATIONSHIP COUNTER (16 OCT 2026)
+    // =====================================================
+    const relationshipStart = new Date(2026, 9, 16, 0, 0, 0);
+
+    function updateRelationshipCounter() {
+      const now = new Date();
+      const diffMs = now - relationshipStart;
+
+      const elYears = document.getElementById('cntYears');
+      const elMonths = document.getElementById('cntMonths');
+      const elDays = document.getElementById('cntDays');
+      const elHours = document.getElementById('cntHours');
+      const elMinutes = document.getElementById('cntMinutes');
+      const elSeconds = document.getElementById('cntSeconds');
+      const elTotal = document.getElementById('badgeTotalDays');
+      const elAnniv = document.getElementById('badgeAnniversary');
+
+      if (!elYears) return;
+
+      if (diffMs < 0) {
+        const daysLeft = Math.ceil(Math.abs(diffMs) / (1000 * 60 * 60 * 24));
+        elYears.textContent = '0';
+        elMonths.textContent = '0';
+        elDays.textContent = '0';
+        elHours.textContent = '00';
+        elMinutes.textContent = '00';
+        elSeconds.textContent = '00';
+        if (elTotal) elTotal.textContent = `Faltan ${daysLeft} días para empezar`;
+        if (elAnniv) elAnniv.textContent = 'En 365 días cumplimos 1 año';
+        return;
+      }
+
+      let years = now.getFullYear() - relationshipStart.getFullYear();
+      let months = now.getMonth() - relationshipStart.getMonth();
+      let days = now.getDate() - relationshipStart.getDate();
+
+      if (days < 0) {
+        const prevMonthLastDay = new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+        days += prevMonthLastDay;
+        months -= 1;
+      }
+      if (months < 0) {
+        months += 12;
+        years -= 1;
+      }
+
+      const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+      const nextAnniversary = new Date(
+        relationshipStart.getFullYear() + years + 1,
+        relationshipStart.getMonth(),
+        relationshipStart.getDate()
+      );
+      const daysToAnniversary = Math.max(
+        0,
+        Math.ceil((nextAnniversary - now) / (1000 * 60 * 60 * 24))
+      );
+
+      elYears.textContent = String(years);
+      elMonths.textContent = String(months);
+      elDays.textContent = String(days);
+      elHours.textContent = String(now.getHours()).padStart(2, '0');
+      elMinutes.textContent = String(now.getMinutes()).padStart(2, '0');
+      elSeconds.textContent = String(now.getSeconds()).padStart(2, '0');
+
+      if (elTotal) elTotal.textContent = `${totalDays} días y sumando`;
+      if (elAnniv) {
+        const nextYearNum = years + 1;
+        elAnniv.textContent = `En ${daysToAnniversary} días cumplimos ${nextYearNum} ${nextYearNum === 1 ? 'año' : 'años'}`;
+      }
+    }
+
+    updateRelationshipCounter();
+    setInterval(updateRelationshipCounter, 1000);
   </script>
 </body>
 </html>
